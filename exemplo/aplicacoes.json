@@ -1,0 +1,74 @@
+{
+  "applications": [
+    {
+      "name": "Nitrogen-fixing soil microbes",
+      "sector": "agriculture",
+      "chassis": "soil bacteria",
+      "containment": 2,
+      "benefit": 88,
+      "maturity": 6,
+      "biosafety": 81,
+      "dual_use": 24
+    },
+    {
+      "name": "Lab-grown insulin yeast",
+      "sector": "medicine",
+      "chassis": "yeast",
+      "containment": 2,
+      "benefit": 94,
+      "maturity": 9,
+      "biosafety": 92,
+      "dual_use": 31
+    },
+    {
+      "name": "Plastic-eating enzyme vats",
+      "sector": "materials",
+      "chassis": "enzyme system",
+      "containment": 1,
+      "benefit": 76,
+      "maturity": 5,
+      "biosafety": 89,
+      "dual_use": 18
+    },
+    {
+      "name": "Mosquito gene-drive study",
+      "sector": "public health",
+      "chassis": "mosquito",
+      "containment": 3,
+      "benefit": 83,
+      "maturity": 4,
+      "biosafety": 57,
+      "dual_use": 78
+    },
+    {
+      "name": "Carbon-capture algae ponds",
+      "sector": "climate",
+      "chassis": "algae",
+      "containment": 2,
+      "benefit": 85,
+      "maturity": 5,
+      "biosafety": 74,
+      "dual_use": 22
+    },
+    {
+      "name": "Biosensor water sentinels",
+      "sector": "environment",
+      "chassis": "bacteria",
+      "containment": 1,
+      "benefit": 79,
+      "maturity": 7,
+      "biosafety": 86,
+      "dual_use": 35
+    },
+    {
+      "name": "Self-healing concrete spores",
+      "sector": "materials",
+      "chassis": "spores",
+      "containment": 1,
+      "benefit": 71,
+      "maturity": 6,
+      "biosafety": 90,
+      "dual_use": 12
+    }
+  ]
+}
